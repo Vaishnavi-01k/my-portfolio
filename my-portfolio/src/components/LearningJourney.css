@@ -1,0 +1,231 @@
+/* =========================================
+   LEARNING learning
+========================================= */
+
+.learning-section {
+  width: 100%;
+
+  min-height: 100vh;
+
+  padding: 120px 8%;
+
+  background-color: #0d0d0d;
+
+  box-sizing: border-box;
+  scroll-margin-top: 90px;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.learning-container {
+  width: 100%;
+
+  max-width: 1100px;
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.learning-heading {
+  margin-bottom: 60px;
+}
+
+.learning-small-title {
+  margin: 0 0 10px;
+
+  color: #c9b58a;
+
+  font-size: 13px;
+
+  letter-spacing: 3px;
+}
+
+.learning-heading h2 {
+  margin: 0 0 18px;
+
+  color: #f5f0e6;
+
+  font-size: clamp(38px, 5vw, 55px);
+
+  font-weight: 500;
+
+  line-height: 1.1;
+}
+
+.learning-heading h2 span {
+  color: #c9b58a;
+}
+
+.learning-description {
+  max-width: 650px;
+
+  margin: 0;
+
+  color: #aaa49a;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   GRID
+========================================= */
+
+.learning-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 25px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.learning-card {
+  position: relative;
+
+  min-height: 270px;
+
+  padding: 35px;
+
+  border: 1px solid #292929;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    145deg,
+    #181818,
+    #101010
+  );
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.learning-card:hover {
+  transform: translateY(-8px);
+
+  border-color: #c9b58a;
+}
+
+
+/* =========================================
+   NUMBER
+========================================= */
+
+.learning-number {
+  position: absolute;
+
+  top: 25px;
+
+  right: 30px;
+
+  color: #c9b58a;
+
+  font-size: 13px;
+
+  letter-spacing: 2px;
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.learning-icon {
+  width: 50px;
+
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-bottom: 25px;
+
+  border: 1px solid #39352f;
+
+  border-radius: 8px;
+
+  color: #c9b58a;
+}
+
+.learning-icon svg {
+  font-size: 26px;
+}
+
+
+/* =========================================
+   TEXT
+========================================= */
+
+.learning-card h3 {
+  margin: 0 0 15px;
+
+  color: #f5f0e6;
+
+  font-size: 22px;
+
+  font-weight: 500;
+}
+
+.learning-card p {
+  margin: 0;
+
+  color: #aaa49a;
+
+  font-size: 14px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+  .learning-section {
+    padding: 90px 6%;
+  }
+
+  .learning-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 500px) {
+
+  .learning-card {
+    padding: 28px;
+
+    min-height: auto;
+  }
+
+  .learning-heading h2 {
+    font-size: 38px;
+  }
+
+  .learning-card h3 {
+    font-size: 20px;
+  }
+
+}

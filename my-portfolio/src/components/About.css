@@ -1,0 +1,161 @@
+.about {
+  min-height: 100vh;
+
+  padding: 120px 8%;
+
+  background-color: #111111;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.section-heading p {
+  color: #c9b58a;
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  color: #f5f0e6;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+.about-container {
+  max-width: 1100px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+
+  gap: 80px;
+
+  align-items: center;
+}
+
+.about-card {
+  min-height: 350px;
+
+  padding: 40px;
+
+  border: 1px solid #292929;
+  border-radius: 10px;
+
+  background: linear-gradient(
+    145deg,
+    #181818,
+    #101010
+  );
+
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.about-number {
+  position: absolute;
+
+  top: 25px;
+  right: 30px;
+
+  color: #c9b58a;
+
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.about-card h3 {
+  font-size: 35px;
+  font-weight: 500;
+
+  color: #f5f0e6;
+
+  line-height: 1.25;
+}
+
+.about-card h3:nth-of-type(2) {
+  color: #c9b58a;
+}
+
+.about-line {
+  width: 60px;
+  height: 2px;
+
+  background-color: #c9b58a;
+
+  margin-top: 30px;
+}
+
+.about-content h3 {
+  font-size: 27px;
+  font-weight: 500;
+
+  line-height: 1.5;
+
+  color: #f5f0e6;
+
+  margin-bottom: 25px;
+}
+
+.about-content p {
+  color: #aaa49a;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  margin-bottom: 18px;
+}
+
+.about-info {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 15px;
+
+  margin-top: 35px;
+}
+
+.about-info div {
+  padding: 18px;
+
+  border: 1px solid #292929;
+
+  border-radius: 6px;
+
+  transition: transform 0.3s ease,
+              border-color 0.3s ease;
+}
+
+.about-info div:hover {
+  transform: translateY(-5px);
+
+  border-color: #c9b58a;
+}
+
+.about-info span {
+  display: block;
+
+  color: #777;
+
+  font-size: 12px;
+
+  margin-bottom: 8px;
+
+  text-transform: uppercase;
+
+  letter-spacing: 1px;
+}
+
+.about-info strong {
+  color: #e8e1d5;
+
+  font-size: 14px;
+
+  font-weight: 500;
+}

@@ -1,0 +1,163 @@
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+  width: 100%;
+  background-color: #0d0d0d;
+  border-top: 1px solid #292929;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   FOOTER CONTAINER
+========================================= */
+
+.site-footer-container {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  padding: 60px 30px 25px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   NAME
+========================================= */
+
+.site-footer-name {
+  margin: 0 0 12px;
+
+  color: #f5f0e6;
+
+  font-size: 28px;
+  font-weight: 600;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.site-footer-description {
+  margin: 0;
+
+  color: #aaa49a;
+
+  font-size: 14px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   LINKS
+========================================= */
+
+.site-footer-links {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 30px;
+
+  margin-top: 25px;
+  margin-bottom: 45px;
+}
+
+.site-footer-links a {
+  color: #aaa49a;
+
+  font-size: 14px;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.site-footer-links a:hover {
+  color: #c9b58a;
+
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   BOTTOM
+========================================= */
+
+.site-footer-bottom {
+  width: 100%;
+
+  padding-top: 22px;
+
+  border-top: 1px solid #292929;
+
+  text-align: center;
+}
+
+.site-footer-bottom p {
+  margin: 0;
+
+  color: #77736c;
+
+  font-size: 13px;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .site-footer-container {
+    padding: 45px 20px 20px;
+  }
+
+  .site-footer-name {
+    font-size: 24px;
+  }
+
+  .site-footer-description {
+    max-width: 90%;
+
+    font-size: 13px;
+  }
+
+  .site-footer-links {
+    gap: 20px;
+
+    margin-top: 22px;
+    margin-bottom: 35px;
+  }
+
+  .site-footer-links a {
+    font-size: 13px;
+  }
+
+  .site-footer-bottom {
+    padding-top: 18px;
+  }
+
+  .site-footer-bottom p {
+    font-size: 12px;
+  }
+}
